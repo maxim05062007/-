@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Конфигуратор ПК</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>🖥 Конфигуратор ПК</h1>
+  <p>Собери современный компьютер и рассчитай стоимость</p>
+</header>
+
+<nav>
+  <a href="index.html">🏠 Главная</a>
+  <a href="info.html">📄 Информация</a>
+  <a href="media.html">🎬 Медиа</a>
+  <a href="comments.html">💬 Конфигуратор</a>
+</nav>
+
+<main>
+
+<!-- ================== КОНФИГУРАТОР ================== -->
+<h2>Выбор комплектующих</h2>
+
+<div class="config-box">
+
+<label>🧠 Процессор</label>
+<select id="cpu">
+<option value="0,0">Выберите процессор</option>
+<option value="4500,65">Intel Core i5-12400F</option>
+<option value="7500,125">Intel Core i7-12700K</option>
+<option value="8000,105">AMD Ryzen 7 5800X</option>
+</select>
+
+<label>🎮 Видеокарта</label>
+<select id="gpu">
+<option value="0,0">Выберите видеокарту</option>
+<option value="9000,200">RTX 3060</option>
+<option value="14000,285">RTX 4060 Ti</option>
+<option value="20000,320">RTX 4070</option>
+</select>
+
+<label>💾 Оперативная память</label>
+<select id="ram">
+<option value="0,0">Выберите RAM</option>
+<option value="1500,5">16GB DDR4</option>
+<option value="2500,8">32GB DDR4</option>
+</select>
+
+<label>💽 Накопитель</label>
+<select id="ssd">
+<option value="0,0">Выберите SSD</option>
+<option value="1200,3">512GB SSD</option>
+<option value="2000,5">1TB SSD</option>
+</select>
+
+<br>
+
+<button onclick="calculateConfig()">💰 Рассчитать</button>
+<button onclick="resetConfig()">🔄 Сброс</button>
+
+<div id="result"></div>
+
+</div>
+
+<hr>
+
+<!-- ================== КОММЕНТАРИИ ================== -->
+<h2>💬 Отзывы пользователей</h2>
+
+<input id="name" placeholder="Ваше имя">
+<textarea id="text" placeholder="Ваш комментарий..."></textarea>
+
+<button onclick="addComment()">Добавить</button>
+
+<div id="list"></div>
+
+</main>
+
+<footer>
+<p>© 2026 | IT проект</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
